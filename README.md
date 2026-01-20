@@ -20,26 +20,27 @@ The application is intended as a learning and demonstration project, focusing on
 
 ## Project Structure
 
-Django/
-├── my_project/
-│ ├── manage.py
-│ ├── my_project/
-│ │ ├── init.py
-│ │ ├── asgi.py
-│ │ ├── settings.py
-│ │ ├── urls.py
-│ │ └── wsgi.py
-│ └── blog/
-│ ├── migrations/
-│ ├── init.py
-│ ├── admin.py
-│ ├── apps.py
-│ ├── models.py
-│ ├── tests.py
-│ └── views.py
-├── .gitignore
-└── README.md
-
+```bash
+    Django/
+    ├── my_project/
+    │ ├── manage.py
+    │ ├── my_project/
+    │ │ ├── init.py
+    │ │ ├── asgi.py
+    │ │ ├── settings.py
+    │ │ ├── urls.py
+    │ │ └── wsgi.py
+    │ └── blog/
+    │ ├── migrations/
+    │ ├── init.py
+    │ ├── admin.py
+    │ ├── apps.py
+    │ ├── models.py
+    │ ├── tests.py
+    │ └── views.py
+    ├── .gitignore
+    └── README.md
+```
 
 **Note:** The virtual environment (`venv/`) is intentionally excluded from version control.
 
