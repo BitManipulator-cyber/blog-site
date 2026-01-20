@@ -62,25 +62,29 @@ The application is intended as a learning and demonstration project, focusing on
    git clone git@github.com:BitManipulator-cyber/blog-site.git
    cd blog-site
    ```
+
 **2. Create and activate a virtual environment**
     ```bash
     python3 -m venv venv
     source venv/bin/activate
     ```
+
 **3. Install dependencies**
     ```bash
     pip install -r requirements.txt
     ```
+
 **4. Apply database migrations**
     ```bash
     python manage.py migrate
     ```
 
-**4. Run the development server**
+**5. Run the development server**
     ```bash
     python manage.py runserver
     ```
-**4. Access the application**
+
+**6. Access the application**
     ```bash
     http://127.0.0.1:8000/ or http://localhost:8000/
     ```
