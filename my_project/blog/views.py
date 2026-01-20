@@ -1,0 +1,34 @@
+from django.shortcuts import render
+
+posts = [
+    {
+        'author': 'CoreyMS',
+        'title': 'Blog Post 1',
+        'content': 'First post content',
+        'date_posted': 'August 27, 2018'
+    },
+    {
+        'author': 'Jane Doe',
+        'title': 'Blog Post 2',
+        'content': 'Second post content',
+        'date_posted': 'August 28, 2018'
+    }
+]
+
+"""
+    serves localhost:8000/blog
+    home <- views.py <- urls.py(blog) <- urls.py(my_project)
+
+"""
+def home(request):
+    context = {
+        'posts' : posts
+    }
+    return render(request, 'blog/home.html', context)
+
+"""
+    serves localhost:8000/blog/about
+    about <- views.py(/blog) <- urls.py(blog) <- urls.py(my_project)
+"""
+def about(request):
+    return render(request, 'blog/about.html')
