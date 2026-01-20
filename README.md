@@ -57,34 +57,34 @@ The application is intended as a learning and demonstration project, focusing on
 
 ### Local Development Setup
 
-**1. Clone the repository**
+1. **Clone the repository**
    ```bash
    git clone git@github.com:BitManipulator-cyber/blog-site.git
    cd blog-site
    ```
 
-**2. Create and activate a virtual environment**
+2. **Create and activate a virtual environment**
     ```bash
     python3 -m venv venv
     source venv/bin/activate
     ```
 
-**3. Install dependencies**
+3. **Install dependencies**
     ```bash
     pip install -r requirements.txt
     ```
 
-**4. Apply database migrations**
+4. **Apply database migrations**
     ```bash
     python manage.py migrate
     ```
 
-**5. Run the development server**
+5. **Run the development server**
     ```bash
     python manage.py runserver
     ```
 
-**6. Access the application**
+6. **Access the application**
     ```bash
     http://127.0.0.1:8000/ or http://localhost:8000/
     ```
